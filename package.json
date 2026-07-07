@@ -1,0 +1,19 @@
+{
+  "name": "deobfuscator",
+  "version": "1.0.0",
+  "description": "JavaScript deobfuscator using webcrack with Node.js vm module fallback",
+  "type": "module",
+  "bin": {
+    "deobfuscate": "./deobfuscate.js"
+  },
+  "scripts": {
+    "deobfuscate": "node deobfuscate.js"
+  },
+  "dependencies": {
+    "webcrack": "2.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "bun": ">=1.0.0"
+  }
+}
